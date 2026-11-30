@@ -40,10 +40,12 @@ const rows: StackRow[] = [
   ["TailwindCSS", "Frontend", "tailwind-css"],
   ["SQLServer", "Dados", "sqlserver"],
   ["MySQL", "Dados", "mysql"],
-  ["Postman", "API Teste", "postman"],
+  ["Postman", "Testes de API", "postman"],
   ["Canva", "Design", "canva"],
   ["Figma", "Design", "figma"],
   ["Docusaurus", "SSG", "docusaurus"],
+  ["Git", "Versionamento", "git"],
+  ["GitHub", "Versionamento", "github"]
 ];
 
 export const stacks: Stacks[] = rows.map(([name, category, file], index) => ({

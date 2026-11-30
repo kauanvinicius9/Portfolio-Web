@@ -18,7 +18,7 @@ export function StacksSection() {
   return (
     <section id="stacks" className={styles.hero}>
       <div className={styles.hero__container}>
-        <h2 className={styles.hero__title}>Habilidades</h2>
+        <h2 className={styles.hero__title}>Tecnologias</h2>
 
         <div className={styles.stackGrid}>
           {isLoading ? (
