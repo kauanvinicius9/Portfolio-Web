@@ -9,7 +9,7 @@ export const SkeletonCardProjectsLoad: React.FC = () => {
                 <div className={styles.card__description}></div>
                 <div className={styles.card__image}></div>
                 <div className={styles.card__efficiency}></div>
-                <div className={styles.card__skills}></div>
+                <div className={styles.card__stacks}></div>
                 <div className={styles.card__button}></div>
             </div>
         </div>

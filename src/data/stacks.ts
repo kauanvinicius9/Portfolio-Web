@@ -1,23 +1,23 @@
-import type { Skills } from "../types/skills";
+import type { Stacks } from "../types/stacks";
 
-const images = import.meta.glob<string>("../assets/skillsImages/*.svg", {
+const images = import.meta.glob<string>("../assets/stacksImages/*.svg", {
   eager: true,
   import: "default"
 });
 
 const getImage = (file: string): string => {
-  const image = images[`../assets/skillsImages/${file}-image.svg`];
+  const image = images[`../assets/stacksImages/${file}-image.svg`];
   if (!image) throw new Error(`Imagem não encontrada: ${file}-image.svg`);
   return image;
 };
 
-type SkillRow = [
-  name: Skills["name"], 
-  category: Skills["category"],
+type StackRow = [
+  name: Stacks["name"], 
+  category: Stacks["category"],
   file: string
 ];
 
-const rows: SkillRow[] = [
+const rows: StackRow[] = [
   ["Spring-Boot", "Backend", "springboot"],
   ["MongoDB", "Dados", "mongodb"],
   ["VueJS", "Frontend", "vuejs"],
@@ -46,7 +46,7 @@ const rows: SkillRow[] = [
   ["Docusaurus", "SSG", "docusaurus"],
 ];
 
-export const skills: Skills[] = rows.map(([name, category, file], index) => ({
+export const stacks: Stacks[] = rows.map(([name, category, file], index) => ({
   id: index + 1,
   name,
   category,

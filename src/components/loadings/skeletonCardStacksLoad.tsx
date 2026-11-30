@@ -1,7 +1,7 @@
 import React from "react";
-import styles from "./skeletonCardSkillsLoad.module.scss";
+import styles from "./skeletonCardStacksLoad.module.scss";
 
-export const SkeletonCardSkillsLoad: React.FC = () => {
+export const SkeletonCardStacksLoad: React.FC = () => {
   return (
     <div className={styles.card}>
         <div className={styles.card__image}></div>

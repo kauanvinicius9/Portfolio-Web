@@ -1,4 +1,4 @@
-export interface Skills {
+export interface Stacks {
   id: number;
   name: string;
   category: string;

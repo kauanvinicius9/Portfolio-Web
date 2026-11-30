@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { ProjectsSection } from "../components/projectsSection";
-import { SkillsSection } from "../components/skillsSection";
+import { StacksSection } from "../components/stacksSection";
 import { Contact } from "../components/contact";
 import { Footer } from "../components/footer";
 import { SpinnerLoading } from "../components/loadings/spinnerLoad";
@@ -77,7 +77,7 @@ export function Home() {
 
       {/* Componentes */}
       <ProjectsSection />
-      <SkillsSection />
+      <StacksSection />
       
       <section id="contact" className={styles.contactSection}>
         <div className={styles.container}>

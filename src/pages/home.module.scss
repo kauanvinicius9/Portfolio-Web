@@ -30,7 +30,7 @@
 }
 
 .projectsSection,
-.skillSection,
+.stackSection,
 .contactSection {
   width: 100%;
   padding: 5rem 0;
@@ -156,7 +156,7 @@
   }
 }
 
-.skillGrid {
+.stackGrid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
@@ -170,7 +170,7 @@
   }
 }
 
-.skillCard {
+.stackCard {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
@@ -202,7 +202,7 @@
 
 @media (max-width: 600px) {
   .projectsSection,
-  .skillSection,
+  .stackSection,
   .contactSection {
     padding: 3.5rem 0;
   }
