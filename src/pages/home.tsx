@@ -66,8 +66,9 @@ export function Home() {
             </p>
 
             <p>
-              Sou movido por desafios, possuo inglês avançado e
-              atualmente estou expandindo meus conhecimentos em
+              Sou movido por desafios, possuo inglês avançado, estudando na
+              Cidadão Pró-Mundo (CPM) iniciado em Fevereiro de 2024, finalizando
+              em Julho de 2028. Atualmente estou expandindo meus conhecimentos em
               Inteligência Artificial e Machine Learning.
             </p>
           </div>
