@@ -35,7 +35,7 @@ export function Home() {
               <img src="/image.webp" alt="Foto de perfil" className={styles.hero__image} loading="lazy" />
 
               <h1 className={styles.hero__name}>Kauan Vinícius</h1>
-              <p className={styles.hero__description}>Desenvolvedor Full-Stack | Bosch Brasil</p>
+              <p className={styles.hero__description}>Desenvolvedor Full-Stack</p>
 
               <div className={styles.hero__actions}>
                 <a href="/professional_profile.pdf" target="_blank" rel="noopener noreferrer" className={styles.btnPrimary} aria-label="Visualizar currículo">Perfil Profssional</a>
