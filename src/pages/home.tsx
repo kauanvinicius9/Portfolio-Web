@@ -59,7 +59,7 @@ export function Home() {
             </p>
 
             <p>
-              Atuo há 2 anos na Bosch Campinas, onde iniciei como Jovem
+              Atuo há 1 ano na Bosch Campinas, onde iniciei como Jovem
               Aprendiz e hoje atuo como Meio Oficial. Tenho experiência
               em análise de dados e desenvolvimento de software, focado em
               interfaces visuais.
