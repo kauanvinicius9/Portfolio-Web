@@ -38,7 +38,7 @@ export function Home() {
               <p className={styles.hero__description}>Desenvolvedor Full-Stack</p>
 
               <div className={styles.hero__actions}>
-                <a href="/professional-profile.pdf" target="_blank" rel="noopener noreferrer" className={styles.btnPrimary} aria-label="Visualizar currículo">Perfil Profssional</a>
+                <a href="/professional-profile-kauan-vinicius.pdf" target="_blank" rel="noopener noreferrer" className={styles.btnPrimary} aria-label="Visualizar currículo">Perfil Profssional</a>
                 <a href="#contact" className={styles.btnSecondary} aria-label="Ir para contato">Contato</a>
               </div>
             </div>
