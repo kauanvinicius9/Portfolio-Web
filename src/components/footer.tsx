@@ -9,21 +9,39 @@ export function Footer() {
     <footer className={styles.footer}>
       <div className={styles.footer__container}>
         <div className={styles.footer__socials}>
-          <a href="https://github.com/kauanvinicius9" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={styles.footer__socialLink} title="GitHub">
+          <a 
+            href="https://github.com/kauanvinicius9" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            aria-label="GitHub" 
+            className={styles.footer__socialLink} 
+            title="GitHub">
             <FontAwesomeIcon icon={faGithub} className={styles.footer__icon} />
           </a>
 
-          <a href="https://www.linkedin.com/in/kauan-vin%C3%ADcius-603754417" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={styles.footer__socialLink} title="LinkedIn">
+          <a 
+            href="https://www.linkedin.com/in/kauan-vin%C3%ADcius-603754417" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            aria-label="LinkedIn" 
+            className={styles.footer__socialLink} 
+            title="LinkedIn">
             <FontAwesomeIcon icon={faLinkedin} className={styles.footer__icon} />
           </a>
 
-          <a href="https://www.instagram.com/kauanviniciusl08?igsh=MTA1czhyN3liM3l0NQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className={styles.footer__socialLink} title="Instagram">
+          <a 
+            href="https://www.instagram.com/kauanviniciusl08?igsh=MTA1czhyN3liM3l0NQ==" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            aria-label="Instagram"
+            className={styles.footer__socialLink} 
+            title="Instagram">
             <FontAwesomeIcon icon={faInstagram} className={styles.footer__icon} />
           </a>
         </div>
 
         <div className={styles.footer__link_repository}>
-          <p>Desenvolvido em ReactJS </p>
+          <p>Desenvolvido em React</p>
           <a href="https://www.github.com/kauanvinicius9/Portfolio-Web">Ver código do projeto</a>
         </div>
 

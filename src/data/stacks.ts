@@ -19,15 +19,14 @@ type StackRow = [
 
 const rows: StackRow[] = [
   ["Spring-Boot", "Backend", "springboot"],
-  ["MongoDB", "Dados", "mongodb"],
-  ["VueJS", "Frontend", "vuejs"],
-  ["NextJS", "Frontend", "nextjs"],
-  ["NuxtJS", "Frontend", "nuxtjs"],
+  ["Vue", "Frontend", "vuejs"],
+  ["Next", "Frontend", "nextjs"],
+  ["Nuxt", "Frontend", "nuxtjs"],
   ["PostgreSQL", "Dados", "postgresql"],
   ["HTML", "Frontend", "html"],
   ["CSS", "Frontend", "css"],
   ["Java", "Backend", "java"],
-  ["ReactJS", "Frontend", "reactjs"],
+  ["React", "Frontend", "reactjs"],
   ["FastAPI", "Backend", "fastapi"],
   ["Python", "Backend", "python"],
   ["TypeScript", "Frontend", "typescript"],
@@ -48,7 +47,9 @@ const rows: StackRow[] = [
   ["GitHub", "Versionamento", "github"]
 ];
 
-export const stacks: Stacks[] = rows.map(([name, category, file], index) => ({
+export const stacks: Stacks[] = rows.map((
+  [name, category, file], index
+) => ({
   id: index + 1,
   name,
   category,
