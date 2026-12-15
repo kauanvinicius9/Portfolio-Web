@@ -1,45 +1,42 @@
-import { Router } from "express";
+import { Router, Request, Response } from "express";
 import rateLimit from "express-rate-limit";
 import { z } from "zod";
 
 const router = Router();
 
+const fifteenMinutesMS = 15 * 60 * 1000;
+
 // Limite de tentativas de mensagem
 const contactLimit = rateLimit ({
-    windowMs: 15 * 60 * 100,
+    windowMs: fifteenMinutesMS,
     max: 5,
+    standardHeaders: true,
+    legacyHeaders: false,
     message: { message: "Muitas tentativas" }
 });
 
 // Validação dos campos de mensagem
 const contactSchema = z.object({
-    name: z.string().min(3, "Nome muito curto"),
-    email: z.string().email("Email inválido"),
-    message: z.string().min(10, "Mensagem muito curta")
+    name: z.string().trim().min(3, "Nome muito curto"),
+    email: z.string().trim().email("Email inválido"),
+    message: z.string().trim().min(10, "Mensagem muito curta")
 });
 
-router.post("/contact", contactLimit, async (req, res) => {
-    try {
-        const vData = contactSchema.parse(req.body);
+router.post("/contact", contactLimit, (req: Request, res: Response) => {
+    const parsed = contactSchema.safeParse(req.body);
 
-        return res.status(200).json({
-            message: "Mensagem enviada",
-            data: vData
-        });
-
-    } catch (error: any) {
-        if (error?.errors) {
-            return res.status(400).json({
-                message: "Dados inválidos",
-                errors: error.errors
+    if (!parsed.success) {
+        return res.status(400).json({
+            message: "Dados inválidos",
+            errors: parsed.error.flatten().fieldErrors,
         });
     }
-    
-    console.error("Erro interno no /contact:", error);
-    return res.status(500).json({
-        message: "Erro interno"
+
+    // Envio de e-mail ou persistência da mensagem
+    return res.status(200).json({
+        message: "Mensagem enviada",
+        data: parsed.data,
     });
-   }
 });
 
 export default router;

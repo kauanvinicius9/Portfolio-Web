@@ -82,13 +82,13 @@
     &--success {
       background: $success-bg;
       color: $success-color;
-      border: 1px solid rgba(16, 185, 129, 0.25);
+      border: 1px solid #10b98140;
     }
 
     &--error {
       background: $error-bg;
       color: $error-color;
-      border: 1px solid rgba(239, 68, 68, 0.25);
+      border: 1px solid #ef444440;
     }
   }
 }
