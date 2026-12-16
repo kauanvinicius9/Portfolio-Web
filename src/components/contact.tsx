@@ -79,7 +79,7 @@ export function Contact() {
           type="text"
           placeholder="Seu nome" 
           value={name} 
-          onChange={(e) => setName(e.target.value)} 
+          onChange={(event) => setName(event.target.value)} 
           required 
         />
       </div>
@@ -90,7 +90,7 @@ export function Contact() {
           type="email" 
           placeholder="Seu e-mail" 
           value={email} 
-          onChange={(e) => setEmail(e.target.value)} 
+          onChange={(event) => setEmail(event.target.value)} 
           required
         />
       </div>
@@ -103,7 +103,7 @@ export function Contact() {
           placeholder="Sua mensagem" 
           rows={5} 
           value={message} 
-          onChange={(e) => setMessage(e.target.value)} 
+          onChange={(event) => setMessage(event.target.value)} 
           required
         />
       </div>
@@ -112,7 +112,10 @@ export function Contact() {
         className={styles.form__button} 
         type="submit" 
         disabled={
-          loading || !message.trim() || !email.trim() || !name.trim()
+          loading || 
+          !message.trim() || 
+          !email.trim() || 
+          !name.trim()
         } 
         aria-label="Enviar mensagem">
          {loading ? "Enviando..." : "Enviar mensagem"}
@@ -121,7 +124,9 @@ export function Contact() {
       {statusMessage && (
         <div 
           className={
-            `${styles.form__alert} ${statusType === "success" ? styles["form__alert--success"] : styles["form__alert--error"]}`
+            `${styles.form__alert} ${statusType === "success" 
+              ? styles["form__alert--success"] 
+              : styles["form__alert--error"]}`
           }>
           {statusMessage}
         </div>

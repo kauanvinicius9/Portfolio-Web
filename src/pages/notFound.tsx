@@ -4,7 +4,9 @@ import { useEffect } from "react";
 
 export const NotFound: React.FC = () => {
     // Título da página
-    useEffect(() => {document.title = "404 | Página Não Encontrada"}, []);
+    useEffect(() => {
+        document.title = "404 | Página Não Encontrada"
+    }, []);
 
     return (
         <div className={styles.container}>

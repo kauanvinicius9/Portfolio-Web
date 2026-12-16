@@ -41,7 +41,7 @@ export function Home() {
 
               <h1 className={styles.hero__name}>Kauan Vinícius</h1>
               <p className={styles.hero__description}>
-                Desenvolvedor Full-Stack
+                Desenvolvedor de Software
               </p>
 
               <div className={styles.hero__actions}>
@@ -88,8 +88,7 @@ export function Home() {
             <p>
               Sou movido por desafios, possuo inglês avançado, estudando na
               Cidadão Pró-Mundo (CPM) iniciado em Fevereiro de 2024, finalizando
-              em Julho de 2028. Atualmente estou expandindo meus conhecimentos
-              em Inteligência Artificial e Machine Learning.
+              em Julho de 2028.
             </p>
           </div>
         </div>
