@@ -27,8 +27,8 @@ export function Contact() {
   }, [statusMessage]);
 
   // Integração com EmailJS
-  async function sendEmail(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
+  async function sendEmail(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
 
     if (!name_regex.test(name.trim())) {
       setStatusMessage("Insira um nome válido (mínimo de 02 caracteres)");
