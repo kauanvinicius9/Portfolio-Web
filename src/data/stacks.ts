@@ -38,6 +38,12 @@ const rows: StackRow[] = [
     "nextjs"
   ],
   [
+    "Power Point", 
+    "Microsoft Office",
+    "office",
+    "powerpoint"
+  ],
+  [
     "PostgreSQL", 
     "Dados", 
     "dataAnalysis",
