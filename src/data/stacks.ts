@@ -195,10 +195,11 @@ const rows: StackRow[] = [
   ],
 ];
 
-export const stacks: Stacks[] = rows.map
-(([name, category, folder, file], index) => ({
-  id: index + 1,
-  name,
-  category,
-  image: getImage(folder, file),
-}));
+export const stacks: Stacks[] = rows.map((
+  [name, category, folder, file], index) => ({
+    id: index + 1,
+    name,
+    category,
+    image: getImage(folder, file),
+  })
+);

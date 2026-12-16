@@ -64,8 +64,8 @@ const rows: ProjectRow[] = [
   ],
 ];
 
-export const projects: Projects[] = rows.map(
-  ([title, description, link, efficiency, file], index) => ({
+export const projects: Projects[] = rows.map((
+  [title, description, link, efficiency, file], index) => ({
     id: index + 1,
     title,
     description,
