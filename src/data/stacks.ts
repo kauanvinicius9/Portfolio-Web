@@ -5,13 +5,15 @@ const images = import.meta.glob<string>("../assets/stacksImages/**/*.svg", {
   import: "default",
 });
 
-type StackFolder = "frontend-uiux" | "dataAnalysis" | "office" | "organization";
+type StackFolder = "frontend-design" | "dataAnalysis" | "office" | "organization";
 
 const getImage = (folder: StackFolder,file: string): string => {
   const path = `../assets/stacksImages/${folder}/${file}-image.svg`;
   const image = images[path];
 
-  if (!image) throw new Error(`Imagem não encontrada: ${path}`);
+  if (!image) throw new Error(
+    `Imagem não encontrada: ${path}`
+  );
   return image;
 };
 
@@ -26,13 +28,13 @@ const rows: StackRow[] = [
   [
     "Vue", 
     "Frontend", 
-    "frontend-uiux",
+    "frontend-design",
     "vuejs"
   ],
   [
     "Next", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "nextjs"
   ],
   [
@@ -44,49 +46,49 @@ const rows: StackRow[] = [
   [
     "HTML", 
     "Frontend",
-    "frontend-uiux", 
+    "frontend-design", 
     "html"
   ],
   [
     "CSS", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "css"
   ],
   [
     "React", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "reactjs"
   ],
   [
     "TypeScript", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "typescript"
   ],
   [
     "JavaScript",
      "Frontend",
-     "frontend-uiux",
+     "frontend-design",
      "javascript"
   ],
   [
     "Angular", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "angular"
   ],
   [
     "SCSS / SASS", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "sass-scss"
   ],
   [
     "TailwindCSS", 
     "Frontend",
-    "frontend-uiux",
+    "frontend-design",
     "tailwind-css"
   ],
   [
@@ -104,13 +106,13 @@ const rows: StackRow[] = [
   [
     "Canva",
     "Design",
-    "frontend-uiux",
+    "frontend-design",
     "canva"
   ],
   [
     "Figma", 
     "Design",
-    "frontend-uiux",
+    "frontend-design",
     "figma"
   ],
   [
