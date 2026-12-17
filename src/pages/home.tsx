@@ -73,22 +73,20 @@ export function Home() {
 
           <div className={styles.aboutSection__text}>
             <p>
-              Me chamo Kauan Vinícius, tenho 18 anos e sou Técnico em
-              Desenvolvimento de Sistemas formado pelo SENAI Campinas - Roberto
-              Mange. Em Fevereiro de 2027, iniciarei o ensino superior em
-              Ciência da Computação na UniMetrocamp Wyden.
+              Me chamo Kauan Vinícius, tenho 18 anos e sou Técnico em Desenvolvimento de Sistemas
+              formado pelo SENAI Campinas – Roberto Mange. Em fevereiro de 2027, inicio o curso superior
+              em Ciência da Computação na UniMetrocamp Wyden.
             </p>
 
             <p>
-              Atuo há 1 ano na Bosch Campinas, onde iniciei como Jovem Aprendiz
-              e hoje atuo como Meio Oficial. Tenho experiência em análise de
-              dados e desenvolvimento de software, focado em interfaces visuais.
+              Atuo há 1 ano na Bosch Campinas, onde comecei como Jovem Aprendiz e hoje exerço a função
+              de Meio Oficial. Sou desenvolvedor de software com foco em frontend, análise de dados, 
+              ecossistema Microsoft e aplicação de automações com Inteligência Artificial.
             </p>
 
             <p>
-              Sou movido por desafios, possuo inglês avançado, estudando na
-              Cidadão Pró-Mundo (CPM) iniciado em Fevereiro de 2024, finalizando
-              em Julho de 2028.
+              Movido por desafios e aprendizado contínuo, possuo inglês avançado pela Cidadão Pró-Mundo (CPM),
+              com início em fevereiro de 2024 e previsão de conclusão em julho de 2028.
             </p>
           </div>
         </div>
