@@ -1,9 +1,11 @@
 export interface Projects {
   id: number;
-  title: string;
+  name: string;
   description: string;
-  link: string;
+  tag: string;
+  online: boolean;
+  urlRepository: string;
   efficiency: string;
-  tools: string;
+  urlLive?: string;
   image: string;
 }

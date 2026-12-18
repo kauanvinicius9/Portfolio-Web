@@ -49,14 +49,14 @@ export function Home() {
                   href="/professional-profile-kauan-vinicius.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={styles.btnPrimary}
+                  className={styles.buttonPrimary}
                   aria-label="Visualizar currículo"
                 >
                   Perfil Profssional
                 </a>
                 <a
                   href="#contact"
-                  className={styles.btnSecondary}
+                  className={styles.buttonSecondary}
                   aria-label="Ir para contato"
                 >
                   Contato

@@ -10,7 +10,7 @@ export function StackCard({ stack }: Props) {
     <div className={styles.card}>
       <img 
         src={stack.image} 
-        alt="Logo da ferramenta" 
+        alt={`Logo da ferramenta ${stack.name}`} 
         className={styles.card__image}
         loading="lazy"
       />

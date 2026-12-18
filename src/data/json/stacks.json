@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Vue",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "vuejs"
+  },
+  {
+    "name": "Next",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "nextjs"
+  },
+  {
+    "name": "Power Point",
+    "description": "Microsoft Office",
+    "category": "office",
+    "image": "powerpoint"
+  },
+  {
+    "name": "PostgreSQL",
+    "description": "Dados",
+    "category": "dataAnalysis",
+    "image": "postgresql"
+  },
+  {
+    "name": "HTML",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "html"
+  },
+  {
+    "name": "CSS",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "css"
+  },
+  {
+    "name": "React",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "reactjs"
+  },
+  {
+    "name": "TypeScript",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "typescript"
+  },
+  {
+    "name": "JavaScript",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "javascript"
+  },
+  {
+    "name": "Angular",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "angular"
+  },
+  {
+    "name": "SCSS / SASS",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "sass-scss"
+  },
+  {
+    "name": "TailwindCSS",
+    "description": "Frontend",
+    "category": "frontend-design",
+    "image": "tailwind-css"
+  },
+  {
+    "name": "SQLServer",
+    "description": "Dados",
+    "category": "dataAnalysis",
+    "image": "sqlserver"
+  },
+  {
+    "name": "MySQL",
+    "description": "Dados",
+    "category": "dataAnalysis",
+    "image": "mysql"
+  },
+  {
+    "name": "Canva",
+    "description": "Design",
+    "category": "frontend-design",
+    "image": "canva"
+  },
+  {
+    "name": "Figma",
+    "description": "Design",
+    "category": "frontend-design",
+    "image": "figma"
+  },
+  {
+    "name": "Docusaurus",
+    "description": "Organização",
+    "category": "organization",
+    "image": "docusaurus"
+  },
+  {
+    "name": "Git",
+    "description": "Organização",
+    "category": "organization",
+    "image": "git"
+  },
+  {
+    "name": "KNIME",
+    "description": "Dados",
+    "category": "dataAnalysis",
+    "image": "knime"
+  },
+  {
+    "name": "GitHub",
+    "description": "Organização",
+    "category": "organization",
+    "image": "github"
+  },
+  {
+    "name": "Trello",
+    "description": "Organização",
+    "category": "organization",
+    "image": "trello"
+  },
+  {
+    "name": "Jira",
+    "description": "Organização",
+    "category": "organization",
+    "image": "jira"
+  },
+  {
+    "name": "Excel",
+    "description": "Microsoft Office",
+    "category": "office",
+    "image": "excel"
+  },
+  {
+    "name": "n8n",
+    "description": "Dados",
+    "category": "dataAnalysis",
+    "image": "n8n"
+  },
+  {
+    "name": "Outlook",
+    "description": "Microsoft Office",
+    "category": "office",
+    "image": "outlook"
+  },
+  {
+    "name": "Power Automate",
+    "description": "Microsoft Office",
+    "category": "office",
+    "image": "power-automate"
+  },
+  {
+    "name": "Power BI",
+    "description": "Microsoft Office",
+    "category": "office",
+    "image": "power-bi"
+  },
+  {
+    "name": "Word",
+    "description": "Microsoft Office",
+    "category": "office",
+    "image": "word"
+  }
+]

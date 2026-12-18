@@ -1,9 +1,5 @@
 @use "../variables" as *;
 
-* {
-  font-family: $font-family;
-}
-
 .card {
   background: $bg-card;
   border: 1px solid $border-color;
@@ -25,52 +21,137 @@
     padding: 1.75rem;
     display: flex;
     flex-direction: column;
-    height: 100%;
+    flex: 1;
     box-sizing: border-box;
   }
 
-  &__title {
-    font-size: 1.40rem;
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  &__name {
+    font-size: 1.4rem;
     font-weight: 700;
     color: $text-main;
-    margin-bottom: 0.75rem;
+    margin: 0;
     letter-spacing: -0.01em;
+    min-width: 0;
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    color: #084908;
+    background: #96f896;
+    flex-shrink: 0;
+    padding: 4px 8px;
+    border-radius: $radius-sm;
+
+    &::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #084908;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
   }
 
   &__description {
     color: $text-main;
     font-size: 0.95rem;
     line-height: 1.6;
-    margin-bottom: 1.5rem;
-    flex-grow: 1;
+    margin: 0 0 1.25rem;
   }
 
   &__image {
+    width: 100%;
     border-radius: $radius-sm;
-    margin-bottom: 12px;
+    margin-bottom: 0.75rem;
+    object-fit: cover;
   }
-  
+
   &__efficiency {
     color: $text-muted;
     font-size: 0.92rem;
     line-height: 1.6;
-    margin-bottom: 1.5rem;
-    flex-grow: 1;
+    margin: 0 0 1.25rem;
   }
 
-  &__button {
+  &__tags {
     display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+  }
+
+  &__tag {
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    color: $text-muted;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: stretch;
+    gap: 0.5rem;
+    margin-top: auto;
+  }
+
+  &__buttonUrlLive,
+  &__buttonUrlRepository {
+    flex: 1 1 0;
+    min-width: 0;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
     box-sizing: border-box;
-    padding: 0.7rem 1.25rem;
+    padding: 0.7rem 1rem;
     border-radius: $radius-sm;
+    font-size: 0.9rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: $transition;
+  }
+
+  &__buttonUrlLive {
     background: $blue-primary;
     color: $color-white;
     border: 1px solid $box-shadow;
-    font-size: 0.9rem;
-    text-decoration: none;
-    transition: $transition;
+  }
+
+  &__buttonUrlRepository {
+    background: transparent;
+    color: $color-white;
+    border: 1px solid $blue-primary;
+
+    &--solo {
+      background: $blue-primary;
+      border-color: $box-shadow;
+    }
+  }
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    box-shadow: 0 0 8px #22c55ecc;
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 3px #22c55e66;
+    opacity: 0.65;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card__badge::before {
+    animation: none;
   }
 }

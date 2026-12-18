@@ -1,0 +1,58 @@
+ [ 
+  {
+    "name": "Reviva Velas",
+    "description": "Site de produtos artesanais",
+    "tag": ["Angular", "TypeScript", "SCSS"],
+    "online": true,
+    "urlRepository": "https://github.com/kauanvinicius9/CandleShop",
+    "urlLive": "https://www.revivavelas.com.br",
+    "efficiency": "Desenvolvido para alavancar vendas reais de produtos artesanais utilizando uma vitrine web responsiva e intuitiva. O site está em produção na Vercel indexado na Google Search Console.",
+    "file": "revivavelas"
+  },
+  {
+    "name": "Stock",
+    "description": "Gerenciamento de estoque de ferramentas",
+    "tag": ["FastAPI", "Next", "SQLite"],
+    "online": false,
+    "urlRepository": "https://github.com/kauanvinicius9/Stock",
+    "efficiency": "Desenvolvido para acompanhamento de estoque virtual de ferramentas, diminuindo a desorganização e a ausência de controle.",
+    "file": "stock"
+  },
+  {
+    "name": "FlowStream Engine",
+    "description": "Motor automatizado de máquinas de estado",
+    "tag": ["Django", "SQLite", "Swagger-UI"],
+    "online": false,
+    "urlRepository": "https://github.com/kauanvinicius9/FlowStream-Engine",
+    "efficiency": "Desenvolvido para diminuir o controle manual de fluxos complexos. O sistema guarda o modelo de um processo, como a aprovação de um reembolso, e controla por qual etapa cada pedido real está passando.",
+    "file": "flowstream-engine"
+  },
+  {
+    "name": "Invex",
+    "description": "Simulação de investimentos e acompanhamento financeiro",
+    "tag": ["Vue", "TypeScript", "SCSS"],
+    "online": false,
+    "urlRepository": "https://github.com/kauanvinicius9/Invex",
+    "efficiency": "Desenvolvido para simulação real de investimentos com visualizações de dados através de dashboards, podendo melhorar sua organização financeira de forma eficiente e simples. Seu investimento pode ser calculado com juros simples ou compostos.",
+    "file": "invex"
+  },
+  {
+    "name": "Câmbio",
+    "description": "Conversão de moedas",
+    "tag": ["React", "TypeScript", "CSS"],
+    "online": true,
+    "urlRepository": "https://github.com/kauanvinicius9/Cambio",
+    "urlLive": "https://kauanvinicius9.github.io/Cambio/",
+    "efficiency": "Desenvolvido para simulação real de conversão da moeda brasileira para moedas internacionais ajudando a calcular o valor de uma moeda estrangeira para BRL e quantos reais você precisa desembolsar quando entra na conta spread da casa de câmbio e IOF. A aplicação possui tema claro e escuro e está em produção no GitHub Pages.",
+    "file": "cambio"
+  },
+  {
+    "name": "Task Manager",
+    "description": "Organização de tarefas Kanban",
+    "tag": ["Next", "TailwindCSS", "TypeScript"],
+    "online": false,
+    "urlRepository": "https://github.com/kauanvinicius9/Task-Manager",
+    "efficiency": "Desenvolvido para organização de tarefas do dia a dia ou demandas de trabalho. Você pode acompanhar suas atividades separando em: 'A fazer', 'Pendente' e 'Concluído' com a ajuda de um dashboard.",
+    "file": "task-manager"
+  }
+]
