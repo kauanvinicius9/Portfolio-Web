@@ -42,7 +42,7 @@ export function Footer() {
 
         <div className={styles.footer__link_repository}>
           <p>Desenvolvido em React</p>
-          <a href="https://www.github.com/kauanvinicius9/Portfolio-Web">Ver código do projeto</a>
+          <a href="https://www.github.com/kauanvinicius9/Portfolio-Web" aria-label="Ver código do portfólio">Ver código do projeto</a>
         </div>
 
         <div className={styles.footer__copyright}>

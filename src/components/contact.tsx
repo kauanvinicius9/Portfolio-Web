@@ -117,7 +117,7 @@ export function Contact() {
           !email.trim() || 
           !name.trim()
         } 
-        aria-label="Enviar mensagem">
+        aria-label="Enviar uma mensagem">
          {loading ? "Enviando..." : "Enviar mensagem"}
       </button>
 

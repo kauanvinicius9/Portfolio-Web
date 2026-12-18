@@ -57,7 +57,7 @@ export function Home() {
                 <a
                   href="#contact"
                   className={styles.buttonSecondary}
-                  aria-label="Ir para contato"
+                  aria-label="Mande-me uma mensagem"
                 >
                   Contato
                 </a>
