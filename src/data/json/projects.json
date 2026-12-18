@@ -10,6 +10,16 @@
     "file": "revivavelas"
   },
   {
+    "name": "Câmbio",
+    "description": "Conversão de moedas",
+    "tag": ["React", "TypeScript", "CSS"],
+    "online": true,
+    "urlRepository": "https://github.com/kauanvinicius9/Cambio",
+    "urlLive": "https://kauanvinicius9.github.io/Cambio/",
+    "efficiency": "Desenvolvido para simulação real de conversão da moeda brasileira para moedas internacionais ajudando a calcular o valor de uma moeda estrangeira para BRL e quantos reais você precisa desembolsar quando entra na conta spread da casa de câmbio e IOF. A aplicação possui tema claro e escuro e está em produção no GitHub Pages.",
+    "file": "cambio"
+  },
+  {
     "name": "Stock",
     "description": "Gerenciamento de estoque de ferramentas",
     "tag": ["FastAPI", "Next", "SQLite"],
@@ -35,16 +45,6 @@
     "urlRepository": "https://github.com/kauanvinicius9/Invex",
     "efficiency": "Desenvolvido para simulação real de investimentos com visualizações de dados através de dashboards, podendo melhorar sua organização financeira de forma eficiente e simples. Seu investimento pode ser calculado com juros simples ou compostos.",
     "file": "invex"
-  },
-  {
-    "name": "Câmbio",
-    "description": "Conversão de moedas",
-    "tag": ["React", "TypeScript", "CSS"],
-    "online": true,
-    "urlRepository": "https://github.com/kauanvinicius9/Cambio",
-    "urlLive": "https://kauanvinicius9.github.io/Cambio/",
-    "efficiency": "Desenvolvido para simulação real de conversão da moeda brasileira para moedas internacionais ajudando a calcular o valor de uma moeda estrangeira para BRL e quantos reais você precisa desembolsar quando entra na conta spread da casa de câmbio e IOF. A aplicação possui tema claro e escuro e está em produção no GitHub Pages.",
-    "file": "cambio"
   },
   {
     "name": "Task Manager",
