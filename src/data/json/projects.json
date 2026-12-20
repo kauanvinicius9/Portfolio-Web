@@ -45,14 +45,5 @@
     "urlRepository": "https://github.com/kauanvinicius9/Invex",
     "efficiency": "Desenvolvido para simulação real de investimentos com visualizações de dados através de dashboards, podendo melhorar sua organização financeira de forma eficiente e simples. Seu investimento pode ser calculado com juros simples ou compostos.",
     "file": "invex"
-  },
-  {
-    "name": "Task Manager",
-    "description": "Organização de tarefas Kanban",
-    "tag": ["Next", "TailwindCSS", "TypeScript"],
-    "online": false,
-    "urlRepository": "https://github.com/kauanvinicius9/Task-Manager",
-    "efficiency": "Desenvolvido para organização de tarefas do dia a dia ou demandas de trabalho. Você pode acompanhar suas atividades separando em: 'A fazer', 'Pendente' e 'Concluído' com a ajuda de um dashboard.",
-    "file": "task-manager"
   }
 ]
