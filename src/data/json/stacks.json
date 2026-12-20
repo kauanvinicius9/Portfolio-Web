@@ -19,7 +19,7 @@
   },
   {
     "name": "PostgreSQL",
-    "description": "Dados",
+    "description": "Análise de Dados",
     "category": "dataAnalysis",
     "image": "postgresql"
   },
@@ -73,13 +73,13 @@
   },
   {
     "name": "SQLServer",
-    "description": "Dados",
+    "description": "Análise de Dados",
     "category": "dataAnalysis",
     "image": "sqlserver"
   },
   {
     "name": "MySQL",
-    "description": "Dados",
+    "description": "Análise de Dados",
     "category": "dataAnalysis",
     "image": "mysql"
   },
@@ -109,7 +109,7 @@
   },
   {
     "name": "KNIME",
-    "description": "Dados",
+    "description": "Análise de Dados",
     "category": "dataAnalysis",
     "image": "knime"
   },
@@ -139,7 +139,7 @@
   },
   {
     "name": "n8n",
-    "description": "Dados",
+    "description": "Análise de Dados",
     "category": "dataAnalysis",
     "image": "n8n"
   },

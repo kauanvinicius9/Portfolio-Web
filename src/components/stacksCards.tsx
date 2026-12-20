@@ -16,7 +16,7 @@ export function StackCard({ stack }: Props) {
       />
       <div className={styles.card__body}>
         <h3 className={styles.card__name}>{stack.name}</h3>
-        <p className={styles.card__category}>{stack.category}</p>
+        <p className={styles.card__description}>{stack.description}</p>
       </div>
     </div>
   );
