@@ -2,6 +2,9 @@ import { useState, useEffect } from "react";
 import emailjs from "@emailjs/browser";
 import styles from "./contact.module.scss";
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faPaperPlane, faSpinner } from "@fortawesome/free-solid-svg-icons";
+
 export function Contact() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -117,8 +120,27 @@ export function Contact() {
           !email.trim() || 
           !name.trim()
         } 
-        aria-label="Enviar uma mensagem">
-         {loading ? "Enviando..." : "Enviar mensagem"}
+        aria-label={loading ? "Enviando mensagem" : "Enviar mensagem"}
+      >
+         {loading ? (
+          <>
+            Enviando...
+            <FontAwesomeIcon
+              icon={faSpinner}
+              className={`${styles.form__buttonIcon} ${styles["form__buttonIcon--spin"]}`}
+              aria-hidden="true"
+            />  
+          </>
+         ) : (
+          <>
+            Enviar mensagem
+            <FontAwesomeIcon
+              icon={faPaperPlane}
+              className={styles.form__buttonIcon}
+              aria-hidden="true"
+            />
+          </>
+         )}
       </button>
 
       {statusMessage && (

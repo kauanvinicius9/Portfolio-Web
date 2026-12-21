@@ -1,6 +1,9 @@
 import type { Projects } from "../types/projects";
 import styles from "./projectsCards.module.scss";
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGlobe, faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
+
 interface Props {
   project: Projects;
 }
@@ -50,6 +53,11 @@ export function ProjectCard({ project }: Props) {
               aria-label={`Acessar o site do ${project.name}`}
             >
               Acessar site
+              <FontAwesomeIcon
+                icon={faGlobe}
+                className={styles.card__buttonIcon}
+                aria-hidden="true"
+              />
             </a>
           )}
 
@@ -63,6 +71,11 @@ export function ProjectCard({ project }: Props) {
             aria-label={`Ver código do projeto ${project.name}`}
           >
             Ver código
+            <FontAwesomeIcon
+              icon={faArrowUpRightFromSquare}
+              className={styles.card__buttonIcon}
+              aria-hidden="true"
+            />
           </a>
         </div>
       </div>

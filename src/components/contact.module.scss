@@ -7,7 +7,7 @@
 .form {
   background: $bg-card;
   border: 1px solid $border-color;
-  border-radius: $radius-md;
+  border-radius: $radius-sm;
   padding: 2rem;
   display: flex;
   flex-direction: column;
@@ -51,6 +51,10 @@
   }
 
   &__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
     width: 100%;
     background: $blue-primary;
     color: $color-white;
@@ -91,6 +95,15 @@
       border: 1px solid #ef444440;
     }
   }
+
+  &__buttonIcon {
+    font-size: 0.96rem;
+    flex-shrink: 0;
+
+    &--spin {
+      animation: spin 1s linear infinite;
+    }
+  }
 }
 
 @keyframes fadeIn {
@@ -101,5 +114,20 @@
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform : rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form__buttonIcon--spin {
+    animation: none;
   }
 }

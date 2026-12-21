@@ -5,6 +5,9 @@ import { Contact } from "../components/contact";
 import { Footer } from "../components/footer";
 import { SpinnerLoading } from "../components/loadings/spinnerLoad";
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
+
 import styles from "./home.module.scss";
 
 export function Home() {
@@ -52,7 +55,12 @@ export function Home() {
                   className={styles.buttonPrimary}
                   aria-label="Visualizar currículo"
                 >
-                  Perfil Profssional
+                  Currículo
+                  <FontAwesomeIcon
+                    icon={faArrowUpRightFromSquare}
+                    className={styles.buttonIcon}
+                    aria-hidden="true"
+                  />
                 </a>
                 <a
                   href="#contact"

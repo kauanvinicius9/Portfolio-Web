@@ -45,10 +45,14 @@
 }
 
 .buttonPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   padding: 0.75rem 1.75rem;
   background: $blue-primary;
   color: $color-white;
-  border-radius: $radius-md;
+  border-radius: $radius-sm;
   text-decoration: none;
   transition: $transition;
 
@@ -57,12 +61,17 @@
   }
 }
 
+.buttonIcon {
+  flex-shrink: 0;
+  font-size: 0.96rem;
+}
+
 .buttonSecondary {
   padding: 0.75rem 1.75rem;
   background: transparent;
   color: $blue-light;
   border: 1px solid $border-color;
-  border-radius: $radius-md;
+  border-radius: $radius-sm;
   text-decoration: none;
   transition: $transition;
 
@@ -177,7 +186,7 @@
   padding: 1rem 1.25rem;
   background: $bg-card;
   border: 1px solid $border-color;
-  border-radius: $radius-md;
+  border-radius: $radius-sm;
   transition: $transition;
 
   &:hover {

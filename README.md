@@ -12,8 +12,10 @@ Each project features a preview of the main visual interface and the primary tec
 
 ---
 
-Icons Skills: [https://icon-sets](https://icon-sets.iconify.design/?query=mongodb "Click to Access WebSite")</br>
-Icons Links: [https://fontawesome.com](https://fontawesome.com/ "Click to Access WebSite")
+Icons of stacks: [https://icon-sets](https://icon-sets.iconify.design/?query=mongodb "Click to Access WebSite")</br>
+Icons of links and buttons: [https://fontawesome.com](https://fontawesome.com/ "Click to Access WebSite")
+
+`@fortawesome/free-solid-svg-icons` and `@fortawesome/free-brands-svg-icons`
 
 ```powershell
 npm install emailjs
