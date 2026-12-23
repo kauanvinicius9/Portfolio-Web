@@ -25,6 +25,7 @@
     "tag": ["FastAPI", "Next", "SQLite"],
     "online": false,
     "urlRepository": "https://github.com/kauanvinicius9/Stock",
+    "urlLive": "",
     "efficiency": "Desenvolvido para acompanhamento de estoque virtual de ferramentas, diminuindo a desorganização e a ausência de controle.",
     "file": "stock"
   },
@@ -34,6 +35,7 @@
     "tag": ["Django", "SQLite", "Swagger-UI"],
     "online": false,
     "urlRepository": "https://github.com/kauanvinicius9/FlowStream-Engine",
+    "urlLive": "",
     "efficiency": "Desenvolvido para diminuir o controle manual de fluxos complexos. O sistema guarda o modelo de um processo, como a aprovação de um reembolso, e controla por qual etapa cada pedido real está passando.",
     "file": "flowstream-engine"
   },
@@ -43,6 +45,7 @@
     "tag": ["Vue", "TypeScript", "SCSS"],
     "online": false,
     "urlRepository": "https://github.com/kauanvinicius9/Invex",
+    "urlLive": "",
     "efficiency": "Desenvolvido para simulação real de investimentos com visualizações de dados através de dashboards, podendo melhorar sua organização financeira de forma eficiente e simples. Seu investimento pode ser calculado com juros simples ou compostos.",
     "file": "invex"
   }
